@@ -1,0 +1,713 @@
+/* ==========================================================================
+   Resume & Bio-data Website Stylesheet
+   Colour Palette: Navy Blue, White, and Light Grey
+   ========================================================================== */
+
+:root {
+    --navy-dark: #0f2942;
+    --navy-primary: #1b3b6f;
+    --navy-light: #2c5282;
+    --accent-blue: #2563eb;
+    --bg-light: #f4f6f9;
+    --bg-soft: #eef2f6;
+    --white: #ffffff;
+    --text-dark: #1e293b;
+    --text-muted: #475569;
+    --border-color: #d9e2ec;
+    --success-bg: #ecfdf5;
+    --success-text: #065f46;
+    --error-bg: #fef2f2;
+    --error-text: #991b1b;
+    --shadow-sm: 0 2px 6px rgba(15, 41, 66, 0.08);
+    --shadow-md: 0 8px 20px rgba(15, 41, 66, 0.12);
+    --radius: 10px;
+    --transition: 0.25s ease;
+}
+
+/* Reset & Base Styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--navy-primary);
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--accent-blue);
+}
+
+ul {
+    list-style-position: inside;
+}
+
+/* Layout Container */
+.container {
+    width: 100%;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+main {
+    flex: 1;
+    padding: 36px 0 56px;
+}
+
+/* ==========================================================================
+   Header & Navigation Bar
+   ========================================================================== */
+.site-header {
+    background-color: var(--navy-dark);
+    color: var(--white);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 68px;
+    position: relative;
+}
+
+.brand {
+    color: var(--white);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand:hover {
+    color: #dbeafe;
+}
+
+.brand-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.14);
+    padding: 2px 8px;
+    border-radius: 999px;
+    color: #e2e8f0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    font-weight: 500;
+    font-size: 0.96rem;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background-color var(--transition), color var(--transition);
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.nav-links a.active {
+    background-color: var(--white);
+    color: var(--navy-dark);
+    font-weight: 600;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: var(--white);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   Page Banner (Inner Pages)
+   ========================================================================== */
+.page-banner {
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy-primary));
+    color: var(--white);
+    padding: 36px 0;
+    border-bottom: 4px solid var(--navy-light);
+}
+
+.page-banner-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.page-banner h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.page-banner p {
+    color: #cbd5e1;
+    font-size: 1rem;
+}
+
+/* ==========================================================================
+   Hero Section (Home Page)
+   ========================================================================== */
+.hero-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    padding: 36px;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 36px;
+}
+
+.profile-photo-wrap {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 5px solid var(--bg-soft);
+    box-shadow: 0 0 0 3px var(--navy-primary);
+}
+
+.hero-content .eyebrow {
+    display: inline-block;
+    background-color: var(--bg-soft);
+    color: var(--navy-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-size: 2.2rem;
+    color: var(--navy-dark);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.08rem;
+    color: var(--navy-light);
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.hero-content p {
+    color: var(--text-muted);
+    margin-bottom: 22px;
+}
+
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 7px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all var(--transition);
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--navy-dark);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--navy-primary);
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: var(--navy-dark);
+    color: var(--navy-dark);
+}
+
+.btn-outline:hover {
+    background-color: var(--navy-dark);
+    color: var(--white);
+}
+
+.btn-light {
+    background-color: var(--white);
+    color: var(--navy-dark);
+}
+
+.btn-light:hover {
+    background-color: #e2e8f0;
+    color: var(--navy-dark);
+}
+
+.btn-small {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   Sections & Cards
+   ========================================================================== */
+.section {
+    margin-bottom: 36px;
+}
+
+.section-header {
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.45rem;
+    color: var(--navy-dark);
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border-color);
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 64px;
+    height: 2px;
+    background-color: var(--navy-primary);
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.card-static:hover {
+    transform: none;
+    box-shadow: var(--shadow-sm);
+}
+
+.card h3 {
+    color: var(--navy-dark);
+    font-size: 1.12rem;
+    margin-bottom: 8px;
+}
+
+.card p,
+.card li {
+    color: var(--text-muted);
+    font-size: 0.96rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.meta-text {
+    font-size: 0.86rem;
+    color: var(--navy-light);
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* ==========================================================================
+   Tables (Resume Education & Bio-data)
+   ========================================================================== */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    background-color: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+
+.data-table th,
+.data-table td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+.data-table thead th {
+    background-color: var(--navy-dark);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.data-table tbody tr:hover {
+    background-color: #edf2f7;
+}
+
+.biodata-table th {
+    width: 34%;
+    color: var(--navy-dark);
+    font-weight: 600;
+    background-color: #f8fafc;
+}
+
+.biodata-table {
+    min-width: 100%;
+}
+
+/* ==========================================================================
+   Skills, Badges & Filters (Resume Page)
+   ========================================================================== */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.filter-btn {
+    background-color: var(--white);
+    color: var(--navy-dark);
+    border: 1px solid var(--border-color);
+    padding: 7px 15px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--navy-dark);
+    color: var(--white);
+    border-color: var(--navy-dark);
+}
+
+.badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--bg-soft);
+    color: var(--navy-dark);
+    border: 1px solid var(--border-color);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Collapsible Panels (jQuery interactions) */
+.extra-details {
+    display: none;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.styled-list {
+    list-style-type: disc;
+    padding-left: 20px;
+    list-style-position: outside;
+}
+
+.styled-list li {
+    margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   Contact Page & Form
+   ========================================================================== */
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background-color: var(--bg-soft);
+    color: var(--navy-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--navy-dark);
+    margin-bottom: 6px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 13px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    background-color: var(--white);
+    transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--navy-primary);
+    box-shadow: 0 0 0 3px rgba(27, 59, 111, 0.14);
+}
+
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-feedback {
+    display: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-top: 14px;
+    font-size: 0.93rem;
+    font-weight: 500;
+}
+
+.form-feedback.success {
+    display: block;
+    background-color: var(--success-bg);
+    color: var(--success-text);
+    border: 1px solid #a7f3d0;
+}
+
+.form-feedback.error {
+    display: block;
+    background-color: var(--error-bg);
+    color: var(--error-text);
+    border: 1px solid #fecaca;
+}
+
+/* ==========================================================================
+   Footer & Back to Top
+   ========================================================================== */
+.site-footer {
+    background-color: var(--navy-dark);
+    color: #cbd5e1;
+    padding: 22px 0;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-links a {
+    color: #e2e8f0;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.back-to-top {
+    display: none;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    background-color: var(--navy-dark);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+    z-index: 900;
+    transition: background-color var(--transition);
+}
+
+.back-to-top:hover {
+    background-color: var(--accent-blue);
+}
+
+/* ==========================================================================
+   Responsive Design (Mobile & Tablet)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: inline-block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background-color: var(--navy-dark);
+        padding: 12px 20px 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: var(--shadow-md);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px 14px;
+    }
+
+    .hero-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 26px 20px;
+        gap: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn-group {
+        justify-content: center;
+    }
+
+    .page-banner h1 {
+        font-size: 1.65rem;
+    }
+}
+
+/* ==========================================================================
+   Print Styles (For Printing Resume / Bio-data)
+   ========================================================================== */
+@media print {
+    .site-header,
+    .site-footer,
+    .back-to-top,
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #cccccc;
+        break-inside: avoid;
+    }
+
+    .extra-details {
+        display: block !important;
+    }
+}

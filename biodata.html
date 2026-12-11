@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Bio-data of Sanika Y C">
+    <title>Bio-data | Sanika Y C</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                Sanika Y C
+                <span class="brand-tag">CSE | VTU</span>
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                &#9776; Menu
+            </button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html" class="active">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container page-banner-inner">
+            <div>
+                <h1>Personal Bio-data</h1>
+                <p>Personal profile, educational background, and contact details</p>
+            </div>
+            <button type="button" class="btn btn-light print-page-btn no-print">Print Bio-data</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container fade-section">
+        <!-- Personal Profile Details Table -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Personal Details</h2>
+            </div>
+            <div class="table-responsive">
+                <table class="data-table biodata-table">
+                    <tbody>
+                        <tr>
+                            <th>Full Name</th>
+                            <td>Sanika Y C</td>
+                        </tr>
+                        <tr>
+                            <th>Date of Birth</th>
+                            <td>09-06-2006</td>
+                        </tr>
+                        <tr>
+                            <th>Gender</th>
+                            <td>Female</td>
+                        </tr>
+                        <tr>
+                            <th>Nationality</th>
+                            <td>Indian</td>
+                        </tr>
+                        <tr>
+                            <th>Languages Known</th>
+                            <td>English, Kannada, Hindi</td>
+                        </tr>
+                        <tr>
+                            <th>Hobbies</th>
+                            <td>Dancing, Drawing, Listening to Music</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Educational Details -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Educational Details</h2>
+            </div>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>Institution &amp; Board</th>
+                            <th>Year / Semester</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.E. (Computer Science and Engineering)</td>
+                            <td>Sir M. Visvesvaraya Institute of Technology (VTU)</td>
+                            <td>5th Semester (Pursuing)</td>
+                            <td>9.1 CGPA</td>
+                        </tr>
+                        <tr>
+                            <td>12th / PUC (PCMB)</td>
+                            <td>Columbia PU College, State Board</td>
+                            <td>2024</td>
+                            <td>93%</td>
+                        </tr>
+                        <tr>
+                            <td>10th Standard</td>
+                            <td>SG International Public School, CBSE</td>
+                            <td>2022</td>
+                            <td>96%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Contact Information</h2>
+            </div>
+            <div class="card card-static">
+                <ul class="styled-list">
+                    <li><strong>GitHub:</strong> <a href="https://github.com/sanikayc" target="_blank" rel="noopener noreferrer">github.com/sanikayc</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Interactive Declaration Section (jQuery slideToggle) -->
+        <section class="section">
+            <div class="card card-static">
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+                    <h3>Declaration</h3>
+                    <button type="button" id="toggle-declaration-btn" class="btn btn-outline btn-small no-print">
+                        Hide Declaration
+                    </button>
+                </div>
+                <div id="declaration-box" style="margin-top: 12px;">
+                    <p>
+                        I hereby declare that all the details furnished above are true and accurate to the best of my
+                        knowledge and belief.
+                    </p>
+                    <p style="margin-top: 14px; font-weight: 600; color: var(--navy-dark);">
+                        Place: Bangalore &nbsp;|&nbsp; Signature: Sanika Y C
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button (jQuery) -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Sanika Y C. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN and External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

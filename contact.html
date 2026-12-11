@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Information for Sanika Y C">
+    <title>Contact | Sanika Y C</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                Sanika Y C
+                <span class="brand-tag">CSE | VTU</span>
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                &#9776; Menu
+            </button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container page-banner-inner">
+            <div>
+                <h1>Contact Information</h1>
+                <p>Explore my projects on GitHub or send a message using the form below</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container fade-section">
+        <!-- Direct Contact Information Cards -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Contact Details</h2>
+            </div>
+            <article class="card contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h3>GitHub</h3>
+                    <p>
+                        <a href="https://github.com/sanikayc" target="_blank" rel="noopener noreferrer">
+                            github.com/sanikayc
+                        </a>
+                    </p>
+                    <p style="font-size: 0.85rem; margin-top: 4px;">Explore source code and academic repositories</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Interactive Message Form (JavaScript Validation) -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Send a Message</h2>
+            </div>
+            <div class="card card-static">
+                <form id="contact-form" novalidate>
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="sender-name">Your Name</label>
+                            <input type="text" id="sender-name" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-email">Email Address</label>
+                            <input type="email" id="sender-email" name="email" class="form-control" placeholder="name@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-subject">Subject</label>
+                        <input type="text" id="sender-subject" name="subject" class="form-control" placeholder="Reason for reaching out" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-message">Message</label>
+                        <textarea id="sender-message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button (jQuery) -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Sanika Y C. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN and External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

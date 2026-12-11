@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio, Resume, and Bio-data Website of Sanika Y C">
+    <title>Home | Sanika Y C - Resume &amp; Bio-data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                Sanika Y C
+                <span class="brand-tag">CSE | VTU</span>
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                &#9776; Menu
+            </button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container fade-section">
+        <!-- Personal Introduction Hero Section -->
+        <section class="hero-card" aria-label="Personal Introduction">
+            <div class="profile-photo-wrap">
+                <img src="images/profile.jpg" alt="Profile photograph of Sanika Y C" class="profile-photo">
+            </div>
+            <div class="hero-content">
+                <span class="eyebrow">Student Portfolio</span>
+                <h1>Hello, I'm Sanika Y C</h1>
+                <p class="hero-subtitle">B.E. Computer Science &amp; Engineering Student (5th Semester) &bull; Sir M. Visvesvaraya Institute of Technology</p>
+                <p>
+                    I am an undergraduate Computer Science and Engineering student at Sir M. Visvesvaraya Institute of
+                    Technology (VTU), with strong interests in web development, database management, and Python/Java
+                    programming. This website presents my academic Resume, personal Bio-data, and contact information.
+                </p>
+                <div class="btn-group">
+                    <a href="resume.html" class="btn btn-primary">View Resume</a>
+                    <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educational Background Summary -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Educational Background Summary</h2>
+            </div>
+            <div class="grid-3">
+                <article class="card">
+                    <span class="meta-text">Pursuing (5th Semester) | VTU</span>
+                    <h3>B.E. in Computer Science &amp; Engineering</h3>
+                    <p>Sir M. Visvesvaraya Institute of Technology, Bangalore. Current CGPA: 9.1.</p>
+                </article>
+                <article class="card">
+                    <span class="meta-text">2024 | State Board (PCMB)</span>
+                    <h3>12th / Pre-University Course</h3>
+                    <p>Completed at Columbia PU College with 93% aggregate in Physics, Chemistry, Mathematics, and Biology.</p>
+                </article>
+                <article class="card">
+                    <span class="meta-text">2022 | CBSE Board</span>
+                    <h3>10th Standard</h3>
+                    <p>Completed at SG International Public School with 96% aggregate.</p>
+                </article>
+            </div>
+
+            <!-- jQuery Interactive Expandable Academic Highlights -->
+            <div style="margin-top: 18px;">
+                <button type="button" id="toggle-about-btn" class="btn btn-outline btn-small">
+                    Show Academic Highlights
+                </button>
+                <div id="about-extra" class="card card-static extra-details">
+                    <h3>Academic &amp; Technical Focus</h3>
+                    <ul class="styled-list">
+                        <li>Maintaining a 9.1 CGPA across the B.E. Computer Science and Engineering curriculum.</li>
+                        <li>Building practical foundations in Web Development, Database Management (MySQL / SQL), and Python.</li>
+                        <li>Working with modern developer and analytics tools including VS Code, Git, GitHub, Power BI, and Excel.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Interests -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Technical Interests</h2>
+            </div>
+            <div class="grid-2">
+                <article class="card">
+                    <h3>Web Development</h3>
+                    <p>Creating clean, responsive web pages using semantic HTML5, CSS3 styling, JavaScript, and jQuery.</p>
+                </article>
+                <article class="card">
+                    <h3>Database Management</h3>
+                    <p>Designing structured relational databases and writing efficient SQL queries using MySQL.</p>
+                </article>
+                <article class="card">
+                    <h3>Programming &amp; Problem Solving</h3>
+                    <p>Developing structured applications and academic solutions using Python and Java.</p>
+                </article>
+                <article class="card">
+                    <h3>Data Visualization &amp; Version Control</h3>
+                    <p>Analyzing data with Power BI and Excel while managing code versions cleanly with Git and GitHub.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Quick Navigation Links to Resume & Bio-data -->
+        <section class="section">
+            <div class="card card-static">
+                <h3>Explore My Profile</h3>
+                <p style="margin-bottom: 16px;">
+                    View my complete educational qualifications, technical skills, and academic project in my Resume, or check my personal and educational profile in my Bio-data.
+                </p>
+                <div class="btn-group">
+                    <a href="resume.html" class="btn btn-primary">Go to Resume &rarr;</a>
+                    <a href="biodata.html" class="btn btn-outline">Go to Bio-data &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button (jQuery) -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Sanika Y C. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN and External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
